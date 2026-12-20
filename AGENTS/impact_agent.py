@@ -1,1 +1,7 @@
-ROLE='impact and tradeoff review'
+from AGENTS.review import prepare_review
+
+ROLE = "impact and tradeoff review"
+
+
+def run(case: dict) -> dict:
+    return prepare_review(ROLE, case)
